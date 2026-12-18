@@ -1,4 +1,4 @@
-# defend-your-diff
+# defend-it
 
 **Don't merge code you can't explain.**
 
@@ -21,18 +21,18 @@ For Codex, install the self-contained [SKILL.md](SKILL.md) in a new personal ski
   set -e
   root="${CODEX_HOME:-$HOME/.codex}/skills"
   mkdir -p "$root"
-  mkdir "$root/defend-your-diff"
-  curl -fsSL https://raw.githubusercontent.com/thomas-fan/defend-your-diff/trunk/SKILL.md \
-    -o "$root/defend-your-diff/SKILL.md"
+  mkdir "$root/defend-it"
+  curl -fsSL https://raw.githubusercontent.com/thomas-fan/defend-it/trunk/SKILL.md \
+    -o "$root/defend-it/SKILL.md"
 )
 ```
 
 Start a fresh session in your project and try one of these prompts. Replace the example target with yours.
 
 ```text
-$defend-your-diff main...HEAD
-$defend-your-diff https://github.com/owner/project/pull/42
-$defend-your-diff https://gitlab.com/group/project/-/merge_requests/42
+$defend-it main...HEAD
+$defend-it https://github.com/owner/project/pull/42
+$defend-it https://gitlab.com/group/project/-/merge_requests/42
 ```
 
 Other skill-aware clients can load the same file using their own installation and invocation conventions. The agent follows your language. It needs read access to the target through your existing tools or checkout. The skill adds no service, credentials or runtime dependencies.

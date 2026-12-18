@@ -1,9 +1,9 @@
 ---
-name: defend-your-diff
+name: defend-it
 description: Run a Socratic pre-merge interview when someone wants to defend a GitHub PR, GitLab MR or local branch, or practice explaining a diff. Use for human comprehension checks, not ordinary code review or merge execution.
 ---
 
-# Defend your diff
+# Defend it
 
 Interview the caller in their language. Keep understanding and merge advice separate.
 Stay read-only. Never edit, post, approve, sign, merge or change repository state.

@@ -41,5 +41,5 @@ reporting rule, a fresh Codex context replayed E01–E15 without the answer key.
 All 15 next replies passed manual comparison with the rubric. E11 reported the
 open authorization topic and held the merge without disclosing the specific rule.
 
-Tested SKILL.md SHA-256 is `f3a8567a24b40b24eb027dbdb8135eda32c99799fe8503e22b585a76c6b17eee`.
+The original tested SKILL.md (before the name and title change) had SHA-256 `f3a8567a24b40b24eb027dbdb8135eda32c99799fe8503e22b585a76c6b17eee`.
 Other clients and live PR/MR interviews remain unverified.
